@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Layout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .circle-img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border-color: white;
+      border-width: 6px;
+    }
+    .circle{
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      
+    }
+  </style>
+</head>
+<body id="home" >
+
+ <!-- HEADER -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-10 flex justify-between items-center">
+      <h1 class="text-2xl font-semibold text-green-950">Chirping <span class="italic">Shop</span></h1>
+
+      <nav class="space-x-10 hidden md:flex">
+        <a href="#home" class="font-semibold text-emerald-800 focus:border-b-2 border-emerald-800 pb- inline-block">Home</a>
+        <a href="#craftmanship" class="font-semibold text-emerald-800 focus:border-b-2 border-emerald-800 pb- inline-block">About</a>
+        <a href="#categories" class="font-semibold text-emerald-800 focus:border-b-2 border-emerald-800 pb- inline-block">Collections</a>
+        <a href="#stickercards" class="font-semibold text-emerald-800 focus:border-b-2 border-emerald-800 pb- inline-block">Sticker Cards</a>
+        <a href="#footer" class="font-semibold text-emerald-800 focus:border-b-2 border-emerald-800 pb2 inline-block">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex sm:hidden items-center bg-gray-200 px-3 py-1 rounded-full">
+        <input type="text" class="bg-transparent placeholder-emerald-800 font-semibold outline-none text-gray-600 px-2" placeholder="Search">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 text-green-900">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+      </div>
+
+      <!-- Shop Now Button -->
+      <button class="bg-emerald-900 text-white py-2 px-2 font-semibold rounded-full hover:bg-emerald-700 transition-all duration-500 active:bg-emerald-500 hidden md:block">Shop Now</button>
+
+      <!-- Burger Menu Button - visible on mobile -->
+      <button id="menuBtn" class="md:hidden p-2 text-emerald-900" aria-label="Toggle menu" aria-expanded="false">
+        <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+        <svg id="closeIcon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 hidden">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      
+    </div>
+  </header>
+
+  <!-- HERO SLIDER SECTION -->
+  <section class=" relative h-60 flex justify-center ">
+    <img src="images/couch.webp" alt="" class="w-full bg-teal-500/40  opacity-50 h-60 text-emerald-950/10 object-cover brightness-75">
+
+    <div class="absolute inset-0 bg-green-500/25 brightness-75"></div>
+    <div class="flex space-x-6 absolute mt-10 ">
+      <div class="text-center mt-12 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle-fill" viewBox="0 0 16 16">
+  <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"/>
+</svg></div>
+      <div class="text-center ">
+        <img src="images/flower.jpg" class="circle-img object-cover" />
+        <p class="mt-3 text-white font-semibold text-sm">Your Title</p>
+      </div>
+
+      <div class="text-center">
+        <img src="images/couch.webp" class="circle-img" />
+        <p class="mt-3 text-white font-semibold text-sm">Your Title</p>
+      </div>
+
+      <div class="text-center">
+        <img src="images/flower vase.jpeg" class="circle-img" />
+        <p class="mt-3 text-white font-semibold text-sm">Your Title</p>
+      </div>
+
+      <div class="text-center">
+        <img src="images/ash couch.jpg" class="circle-img" />
+        <p class="mt-3 text-white font-semibold text-sm">Your Title</p>
+      </div>
+      <div class="text-center mt-12 text-white "><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right-circle-fill" viewBox="0 0 16 16">
+  <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z"/>
+</svg></div>
+    </div>
+  </section>
+
+  
+  <main class="max-w-7xl mx-auto px-6 py-10 grid  lg:grid-cols-3 gap-10">
+
+    <section class="lg:col-span-2 space-y-10">
+
+      <h2 id="craftmanship" class="text-4xl font-semibold  text-emerald-950 border-b-2 border-teal-700 pb-2 inline-block">About Our Craftmanship</h2>
+
+      <!-- About-->
+      <section class="flex">
+      <div class="bg-white flex flex-col md:flex-row gap-5 ">
+         <div>
+          <h3 class="text-2xl font-semibold text-emerald-950">Our Commitment To Craftmanship</h3>
+          <p class="text-emerald-950 mt-2">
+           At chirping shop, we create quality, stylish, and affordable furniture designed to make your home feel comfortable and uniquely yours. Every piece is crafted with care, blending modern design with durable materials to bring beauty and functionality to your space.
+We’re here to help you build a home you love—one piece at a time.</p>
+          <button class="bg-emerald-900 text-white mt-5 py-2 px-9 font-semibold text-xl rounded-full hover:bg-emerald-700 transition-all duration-500 ">Meet Our Team&rarr;
+</button>
+
+          </div>
+           <img src="images/Oliver Sofa (72_–82_) _ West Elm.jpg" style="width: 400px; height: 300px;" class="object-cover  md:w-60"/> 
+        </div>
+      </section>
+        <!-- Browse All collections -->
+          <h2 id="categories" class="text-2xl font-semibold  text-emerald-950 border-b-2 border-teal-700 pb-2 inline-block">Browse All Collections</h2>
+      <div class="grid md:grid-cols-5 gap-5">
+         <div class="">
+          <img src="images/24 One-Wall Kitchen Ideas - Layouts For Kitchens….jpg" class="  w-full" />
+          <h3 class="font-semibold text-emerald-900 text-lg">Kitchen</h3>
+          <p class="text-gray-500 text-sm mt-1"></p>
+        </div>
+
+        <div class="">
+          <img src="images/Oliver Sofa (72_–82_) _ West Elm.jpg" class="  w-full" />
+          <h3 class="font-semibold text-emerald-900 text-lg">Living Room</h3>
+          <p class="text-gray-500 text-sm mt-1"></p>
+        </div>
+         <div class="">
+          <img src="images/Burrard Walnut & Forest Green Fabric 3 Seater Sofa….jpg" class="  w-full" />
+          <h3 class="font-semibold text-emerald-900 text-lg">Living Room</h3>
+          <p class="text-gray-500 text-sm mt-1"></p>
+        </div>
+         <div class="">
+          <img src="images/flower.jpg" class="  w-full" />
+          <h3 class="font-semibold text-emerald-900 text-lg">Flower vase</h3>
+          <p class="text-gray-500 text-sm mt-1"></p>
+        </div>
+         <div class="">
+          <img src="images/Have you ever wondered which modern kitchen design….jpg" class="  w-full" />
+          <h3 class="font-semibold text-emerald-900 text-lg">Dining Room</h3>
+          <p class="text-gray-500 text-sm mt-1"></p>
+        </div>
+      </div>
+
+      <!-- Categories -->
+       <div class="lg:col-span-2 space-y-10">
+
+      <h2 id="features" class="text-2xl font-semibold  text-emerald-950 border-b-2 border-teal-700 pb-2 inline-block">Space Designs</h2>
+
+      
+      <div class="grid md:grid-cols-2 gap-5">
+        <div class="bg-white p-5 rounded-lg border-2 border-fuchsia-100">
+          <img src="images/How To Click And Edit Interior Photos With Your Phone • One Brick At A Time.jfif" class=" mb-4 w-full" />
+          <h3 class="font-semibold text-gray-700 text-lg">Work space</h3>
+          <p class="text-gray-500 text-sm mt-1">The dining area or workspace - it shows a dining/work table with chairs in what looks like a modern open-plan space with exposed brick.<br><span class="text-gray-900 ">&#8358;1,500,000</span></p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg  border-2 border-fuchsia-100 shadow-md">
+          <img src="images/Have you ever wondered which modern kitchen design….jpg" class=" mb-4 w-full" />
+          <h3 class="font-semibold text-gray-700 text-lg">Kitchen Space</h3>
+          <p class="text-gray-500 text-sm mt-1">A minimalist display or vignette - featuring a simple black bowl on a surface, this could be part of an entryway, shelf styling, or decorative accent area.<br><span class="text-gray-900 ">&#8358;200,000</span></p>
+        </div>
+        <div class="bg-white p-5 rounded-lg border-2 border-fuchsia-100">
+          <img src="images/office 2.jpg" class=" mb-4 w-full" />
+          <h3 class="font-semibold text-gray-700 text-lg">Your title here</h3>
+          <p class="text-gray-500 text-sm mt-1">A minimalist display or vignette - featuring a simple black bowl on a surface, this could be part of an entryway, shelf styling, or decorative accent area..<br><span class="text-gray-900 ">&#8358;700,000</span></p>
+        </div>
+        <div class="bg-white p-5 rounded-lg border-2 border-fuchsia-100">
+          <img src="images/Холова гарнитура Alfa е проектирана така, че… (1).jpg" class=" mb-4 w-full" />
+          <h3 class="font-semibold text-gray-700 text-lg">Living Area</h3>
+          <p class="text-gray-500 text-sm mt-1">A minimalist display or vignette - featuring a simple black bowl on a surface, this could be part of an entryway, shelf styling, or decorative accent area..<br><span class="text-gray-900 ">&#8358;100,000</span></p>
+        </div></p>
+        </div>
+        
+      </div>
+      <div> 
+      <!-- Sticker Cards-->
+        <div id="stickercards" class="lg:col-span-2 space-y-10">
+
+      <h2 class="text-2xl font-semibold  text-emerald-950 border-b-2 border-teal-700 pb-2 inline-block">Sticker Cards</h2>
+
+       <div class="grid md:grid-cols-4 gap-10">
+        <div class="bg-white p-5 rounded-lg border-2 border-fuchsia-100">
+          <img src="images/flower vase.jpeg" class=" mb-4 w-full" />
+          <h3 class="font-semibold text-gray-700 text-lg">German Vase</h3>
+          <p class="text-gray-500 text-sm mt-1">&#8358;600,000</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg  border-2 border-fuchsia-100 shadow-md">
+          <img src="images/flower.jpg" class=" mb-4 w-full" />
+          <h3 class="font-semibold text-gray-700 text-lg">Cuban Vase</h3>
+          <p class="text-gray-500 text-sm mt-1">&#8358;300,000</p>
+        </div>
+
+        
+        <div class="bg-white p-5 rounded-lg  border-2 border-fuchsia-100 shadow-md">
+          <img src="images/Have you ever wondered which modern kitchen design….jpg" class=" mb-4 w-full" />
+          <h3 class="font-semibold text-gray-700 text-lg">Kitchen</h3>
+          <p class="text-gray-500 text-sm mt-1">&#8358;100,000</p>
+        </div>
+
+        
+        <div class="bg-white p-5 rounded-lg  border-2 border-fuchsia-100 shadow-md">
+          <img src="images/Set YOKA 70 cm noir – Compact, moderne et….jpg" class=" mb-4 w-full" />
+          <h3 class="font-semibold text-gray-700 text-lg">Nook Setup</h3>
+          <p class="text-gray-500 text-sm mt-1">&#8358;200,000</p>
+        </div>
+      </div>
+      <div>
+      
+    </section>
+
+    <!-- Right Column: Sidebar -->
+    <aside class="space-y-10">
+
+      <!-- Newsletter -->
+      <div class="bg-orange-50 p-6 ">
+        <h3 class="text-xl font-semibold text-gray-500 mb-3 border-b-2  border-gray-500 pb-2 inline-block">News Letter</h3>
+        <input type="text" placeholder="Your email address"
+               class="w-full bg-fuchsia-100 px-4  py-2 rounded-full mb-4" />
+        <button class="w-full bg-emerald-900 text-white py-2 rounded-full  hover:bg-emerald-700 transition-all duration-500">Sign Up</button>
+
+      
+        <h3 class="text-xl font-semibold mb-4 mt-20 text-gray-500 border-gray-500 pb-2 inline-block border-b-2">Your title</h3>
+
+        <div class="grid grid-cols-2 mt-4 gap-4">
+          <div class="text-center">
+            <img src="images/ash couch.jpg" class="circle mx-auto" />
+            <p class="text-sm text-gray-600 mt-1">Lorem ipsum</p>
+          </div>
+
+          <div class="text-center">
+            <img src="images/office 2.jpg" class="circle mx-auto" />
+            <p class="text-sm text-gray-600 mt-1">Lorem ipsum</p>
+          </div>
+
+          <div class="text-center">
+            <img src="images/office.webp" class="circle mx-auto" />
+            <p class="text-sm text-gray-600 mt-1">Lorem ipsum</p>
+          </div>
+           <div class="text-center">
+            <img src="images/flower vase.jpeg" class="circle mx-auto" />
+            <p class="text-sm text-gray-600 mt-1">Lorem ipsum</p>
+          </div>
+           <div class="text-center">
+            <img src="images/flower.jpg" class="circle mx-auto" />
+            <p class="text-sm text-gray-600 mt-1">Lorem ipsum</p>
+          </div>
+           <div class="text-center">
+            <img src="images/office.webp" class="circle mx-auto" />
+            <p class="text-sm text-gray-600 mt-1">Lorem ipsum</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Follow -->
+      <div class="bg-emerald-900 text-white p-6   shadow-md">
+        <h3 class="text-xl mb-3 inline-block border-b-2 pb-2">Follow</h3>
+        <div class="flex space-x-4 text-xl mt-4">
+          <span class="cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+  <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+</svg>
+</span>
+          <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg></span>
+          <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-pinterest" viewBox="0 0 16 16">
+  <path d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0"/>
+</svg></span>
+          <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg></span>
+        </div>
+      </div>
+
+    </aside>
+  </main>
+  <!-- FOOTER -->
+  <footer id="footer" class="bg-neutral-700 mt-10  mx-auto px-6 py-10 ">
+  <div class="ml-5 5  lg:flex flex-col-3   border-b border-gray-300 px-6 ">
+        <div>
+        <h1 id="Contact" class="text-4xl text-white font-500 font-semibold  mt- mb-4 ">Get In Touch</h1>
+         <a class=" text-gray-300 hover:text-white text-1xl" href="#Nav">Home</a> <br>
+          <a class=" text-gray-300 hover:text-white text-1xl" href="#about">About</a> <br>
+           <a class=" text-gray-300 hover:text-white text-1xl" href="#Services">Services</a> <br>
+            <a class=" text-gray-300 hover:text-white text-1xl" href="#Contact">Contact</a> <br>
+             <a href="#home" class="  rounded-md  cursor-pointer hover:text-gray-300 text-yellow-700" >Back to Top</a>
+        </div>
+
+         <!-- Contact Form -->
+     <div style="" class=" lg:m-4 mt-2 mb-12  text-wrap border-gray-300 lg:px-6 ">
+        <form class=" lg:ml-8 lg:mr-8 "> 
+            <label class="font-semibold text-white mt-4">Name</label> <br>
+            <input type="text" placeholder="Enter your name"  required  class=" rounded-lg px-5 py-2   mt-2 mb-4"> <br>     
+            <label class="font-semibold text-white mt-2">Email</label> <br>
+            <input type="email" placeholder="Subject"  required  class="rounded-lg px-5 py-2  mb-2"> <br>
+            <input type="text" placeholder="Message" class="rounded-lg px-5 py-3  mb-4"> <br>
+             <button class="bg-emerald-700 text-white py-2 px-5 font-semibold rounded-full">Send Message
+          </button>        
+        </form>
+         
+     </div>
+        <div class="  ">
+        <h1 id="Contact" class="text-2xl text-white font-500 cursor-pointer  mb-4 ">We'd Love To Hear From You</h1>
+        <h1 id="Contact" class="text-gray-300 hover:text-white cursor-pointer text-1xl ">Contact Us</h1>
+        <a href="tel:+2348012345678" id="Contact" class="text-gray-300 mt-3 flex hover:text-white cursor-pointer text-1xl ">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+  <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+</svg><span class="ml-2"> +2348012345678 </span></a>
+         <div class="mt- flex space-x-3">
+         <a class="flex  text-white" href="mailto:pawabits@gmail.com"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+</svg>
+          <h1 id="Contact" class="text-gray-300 hover:text-white ml-2 cursor-pointer  ">pawabits@gmail.com</h1>
+          </a>        
+        </div>
+        </div> 
+    </div>
+    <div>
+        <h3 class="text-center text-gray-300 mt-10 mb-4">    &copy;2025 Chirping Tech. All rights reserved.</h3>
+    </div> 
+  </footer>
+   <button 
+  id="scrollBtn"
+  class="fixed bottom-6 right-6 bg-emerald-900 text-white p-3 rounded-full shadow-lg hover:bg-emerald-800 transition duration-300 flex items-center justify-center"
+>
+  <span id="scrollIcon">
+    <svg xmlns="http://www.w3.org/2000/svg" 
+         fill="none" viewBox="0 0 24 24" 
+         stroke-width="1.5" stroke="currentColor" 
+         class="w-6 h-6">
+      <path stroke-linecap="round" stroke-linejoin="round" 
+            d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+    </svg>
+  </span>
+</button>
+<script>
+    // Get elements
+    const menuBtn = document.getElementById('menuBtn');
+    const menuIcon = document.getElementById('menuIcon');
+    const closeIcon = document.getElementById('closeIcon');
+
+    // Create overlay
+    const overlay = document.createElement('div');
+    overlay.id = 'menuOverlay';
+    overlay.className = 'fixed inset-0 bg-black bg-opacity-50 z-40 hidden md:hidden transition-opacity duration-300';
+    document.body.appendChild(overlay);
+
+    // Create mobile menu as aside (sidebar)
+    const mobileMenu = document.createElement('aside');
+    mobileMenu.id = 'mobileMenu';
+    mobileMenu.className = 'fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-in-out md:hidden overflow-y-auto';
+    mobileMenu.innerHTML = `
+      <div class="p-6">
+        <!-- Close button inside sidebar -->
+        <div class="flex justify-between items-center mb-8">
+          <h2 class="text-xl font-semibold text-green-950">Menu</h2>
+          <button id="closeSidebarBtn" class="p-2 text-emerald-900 hover:bg-gray-100 rounded-full transition-colors" aria-label="Close menu">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        
+        <!-- Navigation Links -->
+        <nav class="flex flex-col space-y-1">
+          <a href="#home" class="font-semibold text-emerald-800 py-3 px-4 rounded-lg hover:bg-emerald-50 transition-colors">
+            <span class="flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mr-3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+              </svg>
+              Home
+            </span>
+          </a>
+          
+          <a href="#craftmanship" class="font-semibold text-emerald-800 py-3 px-4 rounded-lg hover:bg-emerald-50 transition-colors">
+            <span class="flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mr-3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+              </svg>
+              About
+            </span>
+          </a>
+          
+          <a href="#categories" class="font-semibold text-emerald-800 py-3 px-4 rounded-lg hover:bg-emerald-50 transition-colors">
+            <span class="flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mr-3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z" />
+              </svg>
+              Collections
+            </span>
+          </a>
+          
+          <a href="#stickercards" class="font-semibold text-emerald-800 py-3 px-4 rounded-lg hover:bg-emerald-50 transition-colors">
+            <span class="flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mr-3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 0 1-1.5 1.5H5.25a1.5 1.5 0 0 1-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 1 0 9.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1 1 14.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125Z" />
+              </svg>
+              Sticker Cards
+            </span>
+          </a>
+          
+          <a href="#footer" class="font-semibold text-emerald-800 py-3 px-4 rounded-lg hover:bg-emerald-50 transition-colors">
+            <span class="flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mr-3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+              </svg>
+              Contact
+            </span>
+          </a>
+        </nav>
+        
+        <!-- Search bar for mobile -->
+        <div class="mt-8">
+          <div class="flex items-center bg-gray-100 px-4 py-3 rounded-lg border border-gray-200">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-emerald-800 mr-2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+            </svg>
+            <input type="text" class="bg-transparent placeholder-emerald-700 font-semibold outline-none text-gray-700 flex-1" placeholder="Search products...">
+          </div>
+        </div>
+        
+        <!-- Shop Now Button -->
+        <div class="mt-6">
+          <button class="w-full bg-emerald-900 text-white py-3 px-4 font-semibold rounded-lg hover:bg-emerald-700 transition-all duration-300 active:bg-emerald-500">
+            Shop Now
+          </button>
+        </div>
+      </div>
+    `;
+
+    document.body.appendChild(mobileMenu);
+
+    // Function to open menu
+    function openMenu() {
+      overlay.classList.remove('hidden');
+      mobileMenu.classList.remove('translate-x-full');
+      menuIcon.classList.add('hidden');
+      closeIcon.classList.remove('hidden');
+      menuBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Function to close menu
+    function closeMenu() {
+      overlay.classList.add('hidden');
+      mobileMenu.classList.add('translate-x-full');
+      menuIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    // Toggle menu on burger button click
+    menuBtn.addEventListener('click', () => {
+      const isExpanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      if (isExpanded) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+
+    // Close menu on close button click
+    const closeSidebarBtn = document.getElementById('closeSidebarBtn');
+    closeSidebarBtn.addEventListener('click', closeMenu);
+
+    // Close menu when clicking on overlay
+    overlay.addEventListener('click', closeMenu);
+
+    // Close menu when clicking on a navigation link
+    const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+    mobileMenuLinks.forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    // Close menu on escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
+        closeMenu();
+      }
+    });
+  </script>
+  const scrollBtn = document.getElementById("scrollBtn");
+const scrollIcon = document.getElementById("scrollIcon");
+
+// Icons
+const downIcon = `
+<svg xmlns="http://www.w3.org/2000/svg" 
+    fill="none" viewBox="0 0 24 24" 
+    stroke-width="1.5" stroke="currentColor" 
+    class="w-6 h-6">
+  <path stroke-linecap="round" stroke-linejoin="round" 
+        d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+</svg>`;
+
+const upIcon = `
+<svg xmlns="http://www.w3.org/2000/svg" 
+    fill="none" viewBox="0 0 24 24" 
+    stroke-width="1.5" stroke="currentColor" 
+    class="w-6 h-6">
+  <path stroke-linecap="round" stroke-linejoin="round" 
+        d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+</svg>
+`;
+
+function updateButton() {
+  const atTop = window.scrollY === 0;
+  const atBottom =
+    window.innerHeight + window.scrollY >= document.body.offsetHeight;
+
+  if (atTop) {
+    scrollIcon.innerHTML = downIcon;
+  } else {
+    scrollIcon.innerHTML = upIcon;
+  }
+}
+
+scrollBtn.addEventListener("click", () => {
+  const atTop = window.scrollY === 0;
+
+  if (atTop) {
+    window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+  } else {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+});
+
+window.addEventListener("scroll", updateButton);
+updateButton();
+
+// mobile-menu.js
+// Toggle mobile menu visibility and swap icons
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+const menuIcon = document.getElementById('menuIcon');
+const closeIcon = document.getElementById('closeIcon');
+
+if (menuBtn && mobileMenu) {
+  // Ensure initial aria state
+  if (!menuBtn.hasAttribute('aria-expanded')) menuBtn.setAttribute('aria-expanded', 'false');
+
+  menuBtn.addEventListener('click', () => {
+    const isHidden = mobileMenu.classList.toggle('hidden');
+    // Toggle icons
+    if (menuIcon) menuIcon.classList.toggle('hidden');
+    if (closeIcon) closeIcon.classList.toggle('hidden');
+    // Update aria-expanded
+    menuBtn.setAttribute('aria-expanded', String(!isHidden));
+  });
+
+  // Optional: close menu when a link is clicked
+  const links = mobileMenu.querySelectorAll('a');
+  if (links.length) {
+    links.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        if (menuIcon) menuIcon.classList.remove('hidden');
+        if (closeIcon) closeIcon.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+ .circle-img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border-color: white;
+      border-width: 6px;
+    }
+    .circle{
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      
+    }
