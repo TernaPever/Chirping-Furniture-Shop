@@ -342,88 +342,9 @@ We’re here to help you build a home you love—one piece at a time.</p>
       </svg>
     </span>
   </button>
-<script>
-  const scrollBtn = document.getElementById("scrollBtn");
-const scrollIcon = document.getElementById("scrollIcon");
-
-// Icons
-const downIcon = `
-<svg xmlns="http://www.w3.org/2000/svg" 
-    fill="none" viewBox="0 0 24 24" 
-    stroke-width="1.5" stroke="currentColor" 
-    class="w-6 h-6">
-  <path stroke-linecap="round" stroke-linejoin="round" 
-        d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-</svg>`;
-
-const upIcon = `
-<svg xmlns="http://www.w3.org/2000/svg" 
-    fill="none" viewBox="0 0 24 24" 
-    stroke-width="1.5" stroke="currentColor" 
-    class="w-6 h-6">
-  <path stroke-linecap="round" stroke-linejoin="round" 
-        d="M4.5 15.75l7.5-7.5 7.5 7.5" />
-</svg>`;
-
-function updateButton() {
-  const atTop = window.scrollY === 0;
-  const atBottom =
-    window.innerHeight + window.scrollY >= document.body.offsetHeight;
-
-  if (atTop) {
-    scrollIcon.innerHTML = downIcon;
-  } else {
-    scrollIcon.innerHTML = upIcon;
-  }
-}
-
-scrollBtn.addEventListener("click", () => {
-  const atTop = window.scrollY === 0;
-
-  if (atTop) {
-    window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
-  } else {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-});
-
-window.addEventListener("scroll", updateButton);
-updateButton();
-
-// mobile-menu.js
-// Toggle mobile menu visibility and swap icons
-const menuBtn = document.getElementById('menuBtn');
-const mobileMenu = document.getElementById('mobileMenu');
-const menuIcon = document.getElementById('menuIcon');
-const closeIcon = document.getElementById('closeIcon');
-
-if (menuBtn && mobileMenu) {
-  // Ensure initial aria state
-  if (!menuBtn.hasAttribute('aria-expanded')) menuBtn.setAttribute('aria-expanded', 'false');
-
-  menuBtn.addEventListener('click', () => {
-    const isHidden = mobileMenu.classList.toggle('hidden');
-    // Toggle icons
-    if (menuIcon) menuIcon.classList.toggle('hidden');
-    if (closeIcon) closeIcon.classList.toggle('hidden');
-    // Update aria-expanded
-    menuBtn.setAttribute('aria-expanded', String(!isHidden));
-  });
-
-  // Optional: close menu when a link is clicked
-  const links = mobileMenu.querySelectorAll('a');
-  if (links.length) {
-    links.forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-        if (menuIcon) menuIcon.classList.remove('hidden');
-        if (closeIcon) closeIcon.classList.add('hidden');
-        menuBtn.setAttribute('aria-expanded', 'false');
-      });
-    });
-  }
-}
-</script>
+  <!--End of Footer  -->
+        
+ <!-- Burger Menu Script -->
 <script>
     // Get elements
     const menuBtn = document.getElementById('menuBtn');
@@ -571,7 +492,9 @@ if (menuBtn && mobileMenu) {
       }
     });
   </script>
-  <script>
+
+  <!-- Scroll Button Script -->
+<script>
   const scrollBtn = document.getElementById("scrollBtn");
 const scrollIcon = document.getElementById("scrollIcon");
 
@@ -592,8 +515,7 @@ const upIcon = `
     class="w-6 h-6">
   <path stroke-linecap="round" stroke-linejoin="round" 
         d="M4.5 15.75l7.5-7.5 7.5 7.5" />
-</svg>
-`;
+</svg>`;
 
 function updateButton() {
   const atTop = window.scrollY === 0;
@@ -653,7 +575,7 @@ if (menuBtn && mobileMenu) {
     });
   }
 }
-
 </script>
 </body>
 </html>
+
